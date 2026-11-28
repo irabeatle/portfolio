@@ -21,13 +21,13 @@ body {
 
 /* Шапка сайта */
 .hero {
-  padding-top: 60px;
-  padding-bottom: 40px;
+  padding-top: 40px; /* Уменьшил отступ сверху, чтобы поднять шапку */
+  padding-bottom: 20px; /* Уменьшил отступ снизу, чтобы приблизить к проектам */
   text-align: left;
 }
 
 .hero h1 {
-  font-size: 2.5rem; /* Чуть увеличил имя */
+  font-size: 2.5rem;
   font-weight: 700;
   letter-spacing: -0.5px;
 }
@@ -40,32 +40,33 @@ body {
 
 /* Заголовок "Мои проекты" */
 h2 {
-  font-size: 2.2rem; /* Стало значительно крупнее */
-  margin: 60px 0 40px; /* Больше отступа сверху и снизу */
+  font-size: 2.2rem;
+  margin-top: 10px; /* Почти вплотную к шапке */
+  margin-bottom: 40px; /* Отступ до первого проекта */
   font-weight: 700;
 }
 
 h3 {
-  font-size: 1.6rem; /* Названия проектов тоже чуть крупнее */
-  margin: 24px 0 12px; /* Отступ сверху от картинки и снизу к тексту */
+  font-size: 1.6rem;
+  margin: 24px 0 12px;
 }
 
 /* Текст */
 p {
   font-size: 1.05rem;
   color: #444;
-  margin-bottom: 20px; /* Отступ от текста до кнопки */
+  margin-bottom: 20px;
 }
 
-/* Карточки проектов - главное изменение для отступов */
+/* Карточки проектов */
 .project {
-  margin-bottom: 100px; /* Огромный отступ между карточками, чтобы не путались */
+  margin-bottom: 70px; /* Вот здесь расстояние МЕЖДУ проектами (было 100) */
   padding-bottom: 40px;
-  border-bottom: 1px solid #f0f0f0; /* Добавил легкую линию-разделитель снизу каждой карточки */
+  border-bottom: 1px solid #f0f0f0; /* Линия-разделитель */
 }
 
 .project:last-child {
-  border-bottom: none; /* У последней карточки линии не будет */
+  border-bottom: none;
 }
 
 .project img {
@@ -76,14 +77,14 @@ p {
   border-radius: 8px;
   border: 1px solid #eee;
   background-color: #f7f7f7;
-  margin-bottom: 10px; /* Небольшой отступ от картинки до названия */
+  margin-bottom: 10px;
 }
 
 /* Кнопки */
 .btn {
   display: inline-block;
-  margin-top: 15px; /* Отодвигаем кнопку от текста */
-  padding: 14px 24px; /* Увеличил размер кнопки для удобства */
+  margin-top: 15px; 
+  padding: 14px 24px; 
   background: #2b2b2b;
   color: #fff;
   text-decoration: none;

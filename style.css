@@ -48,19 +48,19 @@ h2 {
 /* Названия проектов */
 h3 {
   font-size: 1.5rem;
-  margin: 15px 0 2px 0; /* Снизу всего 2px — текст прилипает к заголовку */
+  margin: 15px 0 2px 0;
 }
 
 /* Текст (описание) */
 p {
   font-size: 1rem;
   color: #444;
-  margin: 0; /* Убрали все отступы у текста */
+  margin: 0;
 }
 
 /* Карточки проектов */
 .project {
-  margin-bottom: 90px !important; /* Огромное расстояние между проектами */
+  margin-bottom: 90px !important;
 }
 
 .project:last-child {
@@ -78,8 +78,8 @@ p {
 
 /* Кнопки */
 .btn {
-  display: block; /* Сделали блочной, чтобы она встала на новую строку */
-  margin-top: 25px; /* Огромный отступ от текста до кнопки */
+  display: block;
+  margin-top: 25px;
   padding: 12px 20px;
   background: #2b2b2b;
   color: #fff;
@@ -87,7 +87,7 @@ p {
   border-radius: 6px;
   font-size: 0.95rem;
   font-weight: 500;
-  width: fit-content; /* Чтобы кнопка не растягивалась на всю ширину */
+  width: fit-content;
   transition: background 0.2s;
 }
 
@@ -101,4 +101,20 @@ p {
   text-align: left;
   color: #999;
   font-size: 0.9rem;
+}
+
+/* =========================================
+   МОБИЛЬНАЯ ВЕРСИЯ (исправляем заголовок)
+   ========================================= */
+@media (max-width: 768px) {
+  /* Уменьшаем имя, чтобы "Ирина Жуковская" влезло в одну строку */
+  .hero h1 {
+    font-size: 2rem; 
+    line-height: 1.2; /* Делаем межстрочный интервал плотнее */
+  }
+  
+  /* Чуть уменьшаем "Мои проекты", чтобы тоже было аккуратно */
+  h2 {
+    font-size: 1.8rem;
+  }
 }

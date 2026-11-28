@@ -11,7 +11,6 @@ body {
   line-height: 1.6;
 }
 
-/* Контейнеры: выравнивают по центру, но текст внутри прижимают влево */
 .hero,
 .projects,
 .footer {
@@ -24,11 +23,11 @@ body {
 .hero {
   padding-top: 60px;
   padding-bottom: 40px;
-  text-align: left; /* Изменено с center на left */
+  text-align: left;
 }
 
 .hero h1 {
-  font-size: 2.2rem;
+  font-size: 2.5rem; /* Чуть увеличил имя */
   font-weight: 700;
   letter-spacing: -0.5px;
 }
@@ -36,29 +35,37 @@ body {
 .subtitle {
   margin-top: 10px;
   color: #777;
-  font-size: 1.05rem;
+  font-size: 1.2rem;
 }
 
-/* Заголовки */
+/* Заголовок "Мои проекты" */
 h2 {
-  font-size: 1.5rem;
-  margin: 40px 0 20px;
+  font-size: 2.2rem; /* Стало значительно крупнее */
+  margin: 60px 0 40px; /* Больше отступа сверху и снизу */
+  font-weight: 700;
 }
 
 h3 {
-  font-size: 1.2rem;
-  margin: 16px 0 8px;
+  font-size: 1.6rem; /* Названия проектов тоже чуть крупнее */
+  margin: 24px 0 12px; /* Отступ сверху от картинки и снизу к тексту */
 }
 
 /* Текст */
 p {
-  font-size: 1rem;
+  font-size: 1.05rem;
   color: #444;
+  margin-bottom: 20px; /* Отступ от текста до кнопки */
 }
 
-/* Карточки проектов */
+/* Карточки проектов - главное изменение для отступов */
 .project {
-  margin-bottom: 50px;
+  margin-bottom: 100px; /* Огромный отступ между карточками, чтобы не путались */
+  padding-bottom: 40px;
+  border-bottom: 1px solid #f0f0f0; /* Добавил легкую линию-разделитель снизу каждой карточки */
+}
+
+.project:last-child {
+  border-bottom: none; /* У последней карточки линии не будет */
 }
 
 .project img {
@@ -68,19 +75,21 @@ p {
   display: block;
   border-radius: 8px;
   border: 1px solid #eee;
-  background-color: #f7f7f7; /* Светлый фон, если картинка не загрузилась */
+  background-color: #f7f7f7;
+  margin-bottom: 10px; /* Небольшой отступ от картинки до названия */
 }
 
 /* Кнопки */
 .btn {
   display: inline-block;
-  margin-top: 12px;
-  padding: 10px 18px;
+  margin-top: 15px; /* Отодвигаем кнопку от текста */
+  padding: 14px 24px; /* Увеличил размер кнопки для удобства */
   background: #2b2b2b;
   color: #fff;
   text-decoration: none;
   border-radius: 6px;
-  font-size: 0.95rem;
+  font-size: 1rem;
+  font-weight: 500;
   transition: background 0.2s;
 }
 
@@ -90,8 +99,8 @@ p {
 
 /* Подвал */
 .footer {
-  padding: 40px 20px;
-  text-align: left; /* Подвал тоже выровнен влево, чтобы всё было в едином стиле */
+  padding: 60px 20px;
+  text-align: left;
   color: #999;
   font-size: 0.9rem;
 }

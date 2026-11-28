@@ -42,33 +42,33 @@ body {
 h2 {
   font-size: 2.2rem;
   margin-top: 10px;
-  margin-bottom: 40px;
+  margin-bottom: 30px; /* Немного уменьшили отступ до первого проекта на всех экранах */
   font-weight: 700;
 }
 
-/* Названия проектов (сильно прижаты к картинке) */
+/* Названия проектов */
 h3 {
   font-size: 1.6rem;
-  margin: 12px 0 6px; /* Уменьшили отступы: сверху от картинки и снизу до текста */
+  margin: 12px 0 6px;
 }
 
 /* Текст (описание) */
 p {
   font-size: 1.05rem;
   color: #444;
-  margin-bottom: 10px; /* Уменьшили отступ от текста до кнопки */
+  margin-bottom: 10px;
 }
 
-/* Карточки проектов */
+/* Карточки проектов - отступы для ДЕСКТОПА */
 .project {
-  margin-bottom: 105px; /* Расстояние МЕЖДУ проектами оставили большим */
+  margin-bottom: 105px; 
 }
 
 .project:last-child {
   margin-bottom: 60px;
 }
 
-/* Картинка (прижата к заголовку) */
+/* Картинка */
 .project img {
   width: 100%;
   max-width: 100%;
@@ -77,14 +77,14 @@ p {
   border-radius: 8px;
   border: 1px solid #eee;
   background-color: #f7f7f7;
-  margin-bottom: 0; /* Убрали лишний отступ под картинкой */
+  margin-bottom: 0;
 }
 
 /* Кнопки */
 .btn {
   display: inline-block;
-  margin-top: 5px; /* Уменьшили отступ от текста до кнопки */
-  padding: 12px 20px; /* Чуть компактнее */
+  margin-top: 5px;
+  padding: 12px 20px;
   background: #2b2b2b;
   color: #fff;
   text-decoration: none;
@@ -104,4 +104,24 @@ p {
   text-align: left;
   color: #999;
   font-size: 0.9rem;
+}
+
+/* =========================================
+   МОБИЛЬНАЯ ВЕРСИЯ (экраны уже 768px)
+   ========================================= */
+@media (max-width: 768px) {
+  /* Уменьшаем отступ от заголовка до первого проекта */
+  h2 {
+    margin-bottom: 15px;
+  }
+
+  /* Уменьшаем отступ МЕЖДУ проектами (кнопка -> след. картинка) */
+  .project {
+    margin-bottom: 40px; 
+  }
+
+  /* Уменьшаем отступ после последнего проекта */
+  .project:last-child {
+    margin-bottom: 30px;
+  }
 }

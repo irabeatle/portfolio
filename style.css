@@ -46,30 +46,29 @@ h2 {
   font-weight: 700;
 }
 
+/* Названия проектов (сильно прижаты к картинке) */
 h3 {
   font-size: 1.6rem;
-  margin: 24px 0 12px;
+  margin: 12px 0 6px; /* Уменьшили отступы: сверху от картинки и снизу до текста */
 }
 
-/* Текст */
+/* Текст (описание) */
 p {
   font-size: 1.05rem;
   color: #444;
-  margin-bottom: 20px;
+  margin-bottom: 10px; /* Уменьшили отступ от текста до кнопки */
 }
 
 /* Карточки проектов */
 .project {
-  margin-bottom: 105px; /* Увеличено в 1,5 раза (было 70px) */
-  padding-bottom: 40px;
-  border-bottom: 1px solid #f0f0f0;
+  margin-bottom: 105px; /* Расстояние МЕЖДУ проектами оставили большим */
 }
 
 .project:last-child {
-  border-bottom: none;
-  margin-bottom: 60px; /* Чуть меньше отступ у последнего, чтобы не было лишней пустоты перед подвалом */
+  margin-bottom: 60px;
 }
 
+/* Картинка (прижата к заголовку) */
 .project img {
   width: 100%;
   max-width: 100%;
@@ -78,19 +77,19 @@ p {
   border-radius: 8px;
   border: 1px solid #eee;
   background-color: #f7f7f7;
-  margin-bottom: 10px;
+  margin-bottom: 0; /* Убрали лишний отступ под картинкой */
 }
 
 /* Кнопки */
 .btn {
   display: inline-block;
-  margin-top: 15px; 
-  padding: 14px 24px; 
+  margin-top: 5px; /* Уменьшили отступ от текста до кнопки */
+  padding: 12px 20px; /* Чуть компактнее */
   background: #2b2b2b;
   color: #fff;
   text-decoration: none;
   border-radius: 6px;
-  font-size: 1rem;
+  font-size: 0.95rem;
   font-weight: 500;
   transition: background 0.2s;
 }

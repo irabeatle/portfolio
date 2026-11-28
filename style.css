@@ -42,7 +42,7 @@ body {
 h2 {
   font-size: 2.2rem;
   margin-top: 10px;
-  margin-bottom: 30px; /* Немного уменьшили отступ до первого проекта на всех экранах */
+  margin-bottom: 30px;
   font-weight: 700;
 }
 
@@ -59,13 +59,15 @@ p {
   margin-bottom: 10px;
 }
 
-/* Карточки проектов - отступы для ДЕСКТОПА */
+/* Карточки проектов - ДЕСКТОП */
 .project {
-  margin-bottom: 105px; 
+  margin-bottom: 80px !important; /* Жестко задаем отступ */
+  padding-bottom: 0;
+  border: none;
 }
 
 .project:last-child {
-  margin-bottom: 60px;
+  margin-bottom: 40px !important;
 }
 
 /* Картинка */
@@ -100,28 +102,26 @@ p {
 
 /* Подвал */
 .footer {
-  padding: 60px 20px;
+  padding: 40px 20px;
   text-align: left;
   color: #999;
   font-size: 0.9rem;
 }
 
 /* =========================================
-   МОБИЛЬНАЯ ВЕРСИЯ (экраны уже 768px)
+   МОБИЛЬНАЯ ВЕРСИЯ
    ========================================= */
 @media (max-width: 768px) {
-  /* Уменьшаем отступ от заголовка до первого проекта */
   h2 {
     margin-bottom: 15px;
   }
 
-  /* Уменьшаем отступ МЕЖДУ проектами (кнопка -> след. картинка) */
+  /* Жестко уменьшаем отступ на мобилке */
   .project {
-    margin-bottom: 40px; 
+    margin-bottom: 30px !important; 
   }
 
-  /* Уменьшаем отступ после последнего проекта */
   .project:last-child {
-    margin-bottom: 30px;
+    margin-bottom: 20px !important;
   }
 }
